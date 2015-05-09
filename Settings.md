@@ -1,1 +1,0 @@
-Ladiret settings and conf..
